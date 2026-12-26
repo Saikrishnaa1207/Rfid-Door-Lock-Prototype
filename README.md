@@ -2,8 +2,6 @@
 
 An Arduino Uno door lock simulation built in Tinkercad. It shows the access-control flow of an RFID lock: prompt for a card, accept or reject it, and drive a motor to unlock.
 
-> **Note:** This version has no RFID reader. Two push buttons simulate a valid and an invalid card.
-
 ![Circuit](images/circuit.png)
 
 ## Features
